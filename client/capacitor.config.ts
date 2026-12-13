@@ -1,0 +1,1 @@
+import type {CapacitorConfig} from '@capacitor/cli';const config:CapacitorConfig={appId:'org.community.sadhanatracker',appName:'Sadhana Tracker',webDir:'dist'};export default config;

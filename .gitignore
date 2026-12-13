@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+client/android/
+server/node_modules/
+server/.env
+*.tsbuildinfo

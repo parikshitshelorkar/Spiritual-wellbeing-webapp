@@ -1,0 +1,1 @@
+{"name":"sadhana-tracker","private":true,"workspaces":["client","server"],"scripts":{"dev":"npm run dev -w client","build":"npm run build -w client","dev:server":"npm run dev -w server","android:add":"npm run android:add -w client","android:sync":"npm run android:sync -w client"}}
